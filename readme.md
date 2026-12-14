@@ -9,7 +9,7 @@
   I'm a guitarist and I love to learn new things, big fan of Mili and Maidcore in general. 
 
   <h5 align="right">
- 𝟏𝟖𝐲𝐨 -- 𝐀𝐫𝐨𝐌𝐚𝐧𝐭𝐢𝐜.
+ 𝟏9𝐲𝐨 -- 𝐀𝐫𝐨𝐌𝐚𝐧𝐭𝐢𝐜.
 
 I adore Yuri, unrelated.
 
