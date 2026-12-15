@@ -6,12 +6,12 @@
 <h5 align="center">
 # 𝐢𝐭'𝐬 𝐁𝐥𝐚𝐧𝐜, 𝐚 𝐩𝐥𝐞𝐚𝐬𝐮𝐫𝐞 𝐭𝐨 𝐦𝐞𝐞𝐭 𝐲𝐨𝐮.
   
-  I'm a guitarist and I love to learn new things, big fan of Mili and Maidcore in general. 
+  I'm a guitarist and I love to learn new things, I like Yuri/GL and other stuff
 
   <h5 align="right">
  𝟏9𝐲𝐨 -- 𝐀𝐫𝐨𝐌𝐚𝐧𝐭𝐢𝐜.
 
-I adore Yuri, unrelated.
+I'm mostly off-tab and do not check messages, whispering is more likely to get a reply from me.
 
 I'm very selective with friends, I don't add randomly.
 
